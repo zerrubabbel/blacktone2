@@ -158,13 +158,22 @@ sudo pacman -S --needed --noconfirm \
   gimp \
   steam \
   obsidian \
+  gamescope \
   vlc
 
 flatpak install --noninteractive flathub \
   com.brave.Browser \
   app.zen_browser.zen \
   dev.edfloreshz.CosmicTweaks \
+  com.mattjakeman.ExtensionManager \
   net.davidotek.pupgui2
+
+# FLATPAK INDEX
+# Brave Browser
+# Zen Browser
+# Cosmic Tweaks
+# Gnome Shell Extension Manager
+# ProtonUp-QT
 
 clear
 sleep 2
