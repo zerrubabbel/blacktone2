@@ -34,6 +34,7 @@ Some software is installed or enabled at user discretion. Blacktone may or will 
 - Flatpak: brave extension-manager ProtonupQT cosmic-tweaks
 - Services will be enabled
 - - gdm is used by default, but a prompt to switch to sddm is included
+- Japanese input support via fcitx5 and mozc
 
 Blacktone provides configurations for:
 - /etc/environment
