@@ -178,6 +178,26 @@ flatpak install --noninteractive flathub \
 clear
 sleep 2
 
+jp_lang() {
+    local lang_choice
+
+    read -rp "Would you like Japanese input support? [Y/n] " lang_choice
+
+    if [[ ! "$lang_choice" =~ ^[Nn] ]]; then
+        sudo pacman -S --needed --noconfirm \
+            fcitx5 \
+            fcitx5-configtool \
+            fcitx5-gtk \
+            fcitx5-mozc \
+            fcitx5-qt
+    fi
+}
+
+jp_lang
+
+clear
+sleep 2
+    
 # SYSTEM CONFIGURATION
 
 echo "Configuring Blacktone software... "
